@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdfbf7">
+  <meta name="description" content="Bouquets de saison, créations florales et livraison artisanale par L'Atelier Floral.">
+  <title>L'Atelier Floral — Fleurs choisies, émotions partagées</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="announcement"><span id="announcement-message">La beauté du jour, livrée chez vous en 2h</span><span class="announcement-dot">·</span><span>-10% avec <strong>FLEUR10</strong></span></div>
+  <div id="store-closure" class="store-closure" hidden></div>
+  <header class="site-header">
+    <button class="mobile-menu icon-button" aria-label="Ouvrir le menu" data-action="mobile-menu"><i class="fa-solid fa-bars"></i></button>
+    <a class="brand" href="#home" aria-label="L'Atelier Floral, accueil"><span class="brand-mark"><i class="fa-solid fa-leaf"></i></span><span>L'Atelier <em>Floral</em></span></a>
+    <nav class="main-nav" id="main-nav"><a href="#home">Accueil</a><a href="#catalogue">Nos bouquets</a><a href="#services">Événements & entreprises</a><a href="#gift">Cadeaux surprise</a><a href="#tracking">Suivi commande</a></nav>
+    <div class="header-actions"><button class="icon-button" aria-label="Rechercher" data-action="focus-search"><i class="fa-solid fa-magnifying-glass"></i></button><button class="icon-button" aria-label="Mon compte" data-action="account"><i class="fa-regular fa-user"></i><span class="action-label">Compte</span></button><button class="icon-button cart-button" aria-label="Ouvrir le panier" data-action="cart"><i class="fa-solid fa-basket-shopping"></i><span class="action-label">Panier</span><b class="cart-count" id="cart-count">0</b></button></div>
+  </header>
+  <div class="search-bar" id="search-bar"><i class="fa-solid fa-magnifying-glass"></i><input id="search-input" type="search" placeholder="Une fleur, une couleur, une occasion…" autocomplete="off"><button class="search-close" data-action="close-search" aria-label="Fermer la recherche"><i class="fa-solid fa-xmark"></i></button><div class="search-results" id="search-results"></div></div>
+  <main id="app" aria-live="polite"></main>
+  <footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark"><i class="fa-solid fa-leaf"></i></span><span>L'Atelier <em>Floral</em></span></a><p>Des fleurs choisies avec soin, composées à la main et livrées avec le cœur.</p><div class="socials"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a></div></div><div><h3>Nous trouver</h3><p>14, rue des Floralies<br>75004 Paris</p><p><a href="tel:+33142680000">01 42 68 00 00</a><br>bonjour@atelierfloral.fr</p></div><div><h3>À votre écoute</h3><p>Mardi au samedi · 9h00 — 19h30<br>Dimanche · 9h30 — 13h00<br>Fermé le lundi</p><a href="#services">Fleurs pour vos événements</a><a href="#tracking">Suivre ma commande</a></div><div><h3>Informations</h3><a href="#legal">Mentions légales</a><a href="#terms">Conditions de vente</a><a href="#privacy">Confidentialité</a><a href="#faq">Questions fréquentes</a><button class="text-button footer-cookie-settings" data-action="cookie-info">Préférences cookies</button><a href="#admin">Espace fleuriste</a></div></div><div class="footer-bottom"><span>© 2026 L'Atelier Floral. Une maison de fleurs indépendante.</span><span><i class="fa-solid fa-lock"></i> Paiement sécurisé · Fleurs de saison</span></div></footer>
+  <a class="whatsapp-float" href="https://wa.me/33142680000?text=Bonjour%2C%20j%E2%80%99aimerais%20parler%20d%E2%80%99une%20composition%20sur-mesure." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><span>Une composition sur-mesure ? Discuter avec notre fleuriste</span></a>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Votre panier" aria-hidden="true"><div class="drawer-head"><div><span class="eyebrow">VOTRE SÉLECTION</span><h2>Le panier <span id="drawer-count">(0)</span></h2></div><button class="icon-button" data-action="close-cart" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button></div><div class="drawer-content" id="cart-content"></div><div class="drawer-bottom" id="cart-bottom"></div></aside>
+  <div class="overlay" id="overlay" data-action="close-overlays" aria-hidden="true"></div><div class="modal-wrap" id="modal-wrap" aria-hidden="true"><div class="modal" id="modal"></div></div><div class="toast" id="toast" role="status"></div>
+  <div class="cookie-banner hidden" id="cookie-banner"><div><strong>Un peu de douceur, sans indiscrétion.</strong><p>Essentiels uniquement, ou préférences personnalisées selon votre choix.</p></div><div class="cookie-actions"><button class="text-button" data-action="cookie-info">Personnaliser / En savoir plus</button><button class="button button-outline" data-cookie-choice="refuse">Tout refuser</button><button class="button button-dark" data-cookie-choice="accept">Tout accepter</button></div></div>
+</body>
+</html>
