@@ -762,6 +762,9 @@ function syncCookieBannerDock(){
 }
 const themeActionBase=handleAction;
 handleAction=function(button){if(button.dataset.action==='toggle-theme'){applySiteTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');return}themeActionBase(button)};
+window.addEventListener('scroll',()=>document.querySelector('#back-to-top')?.classList.toggle('is-visible',window.scrollY>380),{passive:true});
+document.querySelector('#back-to-top')?.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+document.querySelector('#back-to-top')?.classList.toggle('is-visible',window.scrollY>380);
 syncCookieBannerDock();applySiteTheme(getThemeCookie()||document.documentElement.getAttribute('data-theme')||'light',false);
 new MutationObserver(syncCookieBannerDock).observe(document.querySelector('#cookie-banner'),{attributes:true,attributeFilter:['class','hidden']});
 document.addEventListener('click',event=>{
